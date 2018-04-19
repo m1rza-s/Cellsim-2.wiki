@@ -1,3 +1,4 @@
+![](https://media.licdn.com/media/gcrc/dms/image/C4E12AQE-J8Omr6q-PQ/article-cover_image-shrink_720_1280/0?e=2123344800&v=beta&t=I_I0248oL68rrhngpBCFl1yQfMaO-bIO0espDON8U0c)
 # INTRODUCTION
 CellSIM is a pet project of mine. Literally, I started it just to see what would happen given a set of rules.
 
