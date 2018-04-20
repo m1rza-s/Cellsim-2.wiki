@@ -2,8 +2,8 @@ Welcome to the Cellsim-2 wiki!
 
 Please have a look at:
 * [Videos](https://www.youtube.com/playlist?list=PL51L_IfSQA3yUkKgulr_N6w0ur5Kkd3Hm)
+* [The Cells](https://github.com/Lexaron/Cellsim-2/wiki/About-the-Cells)
 * [The Project](https://github.com/Lexaron/Cellsim-2/wiki/About-the-Project)
-* [The Cells](https://github.com/Lexaron/Cellsim-2/wiki/Details)
 
 ## DISCLAIMER
 Most of the code was written in 2016, while I was still a student. I haven't touched it since and I almost cried when I saw some of the bits I wrote back then. I guess I've learned a bit since then.
