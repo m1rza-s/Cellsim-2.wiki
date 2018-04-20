@@ -2,7 +2,7 @@ Welcome to the Cellsim-2 wiki!
 
 Please have a look at:
 * [Videos](https://www.youtube.com/playlist?list=PL51L_IfSQA3yUkKgulr_N6w0ur5Kkd3Hm)
-* [About](https://github.com/Lexaron/Cellsim-2/wiki/About-CellSim)
+* [About](https://github.com/Lexaron/Cellsim-2/wiki/About-the-Project)
 * [Details](https://github.com/Lexaron/Cellsim-2/wiki/Details)
 
 ## DISCLAIMER
